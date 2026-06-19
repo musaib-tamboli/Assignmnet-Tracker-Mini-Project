@@ -1,0 +1,140 @@
+{
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Java OOP Assignment",
+      "subject": "Java",
+      "deadline": "2026-07-25",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "title": "React Hooks Task",
+      "subject": "React",
+      "deadline": "2026-07-28",
+      "priority": "Medium",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "title": "SQL Joins Practice",
+      "subject": "SQL",
+      "deadline": "2026-07-20",
+      "priority": "Low",
+      "status": "Submitted"
+    },
+    {
+      "id": 4,
+      "title": "Binary Search Problems",
+      "subject": "DSA",
+      "deadline": "2026-07-19",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": 5,
+      "title": "OS Scheduling Algorithms",
+      "subject": "OS",
+      "deadline": "2026-07-30",
+      "priority": "Medium",
+      "status": "Pending"
+    },
+    {
+      "id": 6,
+      "title": "DBMS Normalization",
+      "subject": "DBMS",
+      "deadline": "2026-07-21",
+      "priority": "High",
+      "status": "Submitted"
+    },
+    {
+      "id": 7,
+      "title": "CSS Flexbox Layout",
+      "subject": "Web",
+      "deadline": "2026-07-29",
+      "priority": "Low",
+      "status": "Pending"
+    },
+    {
+      "id": 8,
+      "title": "Spring Boot CRUD",
+      "subject": "Java",
+      "deadline": "2026-08-02",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": 9,
+      "title": "Aptitude Mock Test 1",
+      "subject": "Aptitude",
+      "deadline": "2026-07-22",
+      "priority": "Medium",
+      "status": "Submitted"
+    },
+    {
+      "id": 10,
+      "title": "JavaScript ES6 Practice",
+      "subject": "JavaScript",
+      "deadline": "2026-07-24",
+      "priority": "Medium",
+      "status": "Pending"
+    },
+    {
+      "id": 11,
+      "title": "CN Routing Algorithms",
+      "subject": "CN",
+      "deadline": "2026-07-27",
+      "priority": "Low",
+      "status": "Pending"
+    },
+    {
+      "id": 12,
+      "title": "Machine Learning Basics",
+      "subject": "AI",
+      "deadline": "2026-08-01",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": 13,
+      "title": "Power BI Dashboard",
+      "subject": "BI",
+      "deadline": "2026-07-26",
+      "priority": "Medium",
+      "status": "Submitted"
+    },
+    {
+      "id": 14,
+      "title": "Linked List Problems",
+      "subject": "DSA",
+      "deadline": "2026-07-23",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "id": 15,
+      "title": "Mini Project Documentation",
+      "subject": "Project",
+      "deadline": "2026-08-05",
+      "priority": "High",
+      "status": "Pending"
+    },
+    {
+      "title": "Capstone Project ",
+      "subject": "React JS",
+      "deadline": "2026-06-19",
+      "priority": "High",
+      "status": "Pending",
+      "id": 16
+    },
+    {
+      "title": "Project",
+      "subject": "Project",
+      "deadline": "2026-06-19",
+      "priority": "Medium",
+      "status": "Pending",
+      "id": 17
+    }
+  ]
+}

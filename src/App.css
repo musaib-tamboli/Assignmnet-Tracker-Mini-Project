@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.light-mode {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  color: black;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.dark-mode {
+  min-height: 100vh;
+  background-color: #121212;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+footer a {
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  transform: scale(1.2);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
